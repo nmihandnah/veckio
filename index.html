@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arena.io — Lobby</title>
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <div id="lobby">
+    <div class="lobby-container">
+      <h1 class="game-title">ARENA.IO</h1>
+      <p class="subtitle">3D Browser Shooter</p>
+
+      <div class="form-group">
+        <label for="nickname">Tên người chơi</label>
+        <input type="text" id="nickname" placeholder="Enter your name" maxlength="20">
+      </div>
+
+      <div class="form-group">
+        <label for="skin-select">Skin</label>
+        <select id="skin-select">
+          <option value="default">Default</option>
+          <option value="tactical">Tactical</option>
+          <option value="neon">Neon</option>
+          <option value="stealth">Stealth</option>
+          <option value="gold">Gold</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="mode-select">Chế độ</label>
+        <select id="mode-select">
+          <option value="ffa">Free-For-All</option>
+          <option value="1v1">1v1 Duel</option>
+          <option value="2v2">2v2 Team</option>
+          <option value="3v3">3v3 Team</option>
+          <option value="4v4">4v4 Team</option>
+          <option value="gun-game">Gun Game</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="bot-count">Số bot</label>
+        <input type="range" id="bot-count" min="0" max="15" value="8">
+        <span id="bot-count-label">8</span>
+      </div>
+
+      <div class="form-group">
+        <label for="kill-limit">Kill Limit</label>
+        <input type="number" id="kill-limit" min="1" max="100" value="30">
+      </div>
+
+      <button id="play-btn" class="btn-play">▶ PLAY</button>
+
+      <div class="lobby-footer">
+        <a href="admin.html" class="admin-link">⚙ Admin Panel</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/lobby.js"></script>
+</body>
+</html>

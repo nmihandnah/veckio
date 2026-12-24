@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arena.io — Game</title>
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <div id="game-overlay">
+    <!-- Crosshair -->
+    <div id="crosshair"></div>
+
+    <!-- Top HUD -->
+    <div id="hud-top">
+      <div id="hud-team">FFA</div>
+      <div id="kill-count">0 / 30</div>
+      <div id="timer">10:00</div>
+    </div>
+
+    <!-- Kill Feed -->
+    <div id="kill-feed"></div>
+
+    <!-- Leaderboard Panel -->
+    <div id="leaderboard-panel">
+      <h3>🏆 Leaderboard</h3>
+      <div id="leaderboard-list"></div>
+    </div>
+
+    <!-- Bottom HUD -->
+    <div id="hud-bottom">
+      <div id="health-section">
+        <div id="health-bar">
+          <div id="health-fill"></div>
+        </div>
+        <div id="health-text">100 / 100</div>
+      </div>
+
+      <div id="reload-bar-container">
+        <div id="reload-bar"></div>
+      </div>
+
+      <div id="weapon-section">
+        <div id="weapon-info">
+          <div id="weapon-name">Assault Rifle</div>
+          <div id="ammo-display">30 / 90</div>
+        </div>
+        <div id="weapon-slots">
+          <div class="weapon-slot active" data-weapon="rifle">1</div>
+          <div class="weapon-slot" data-weapon="shotgun">2</div>
+          <div class="weapon-slot" data-weapon="sniper">3</div>
+          <div class="weapon-slot" data-weapon="pistol">4</div>
+          <div class="weapon-slot" data-weapon="melee">5</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat -->
+    <div id="chat-box"></div>
+    <input type="text" id="chat-input" placeholder="Nhập tin nhắn...">
+
+    <!-- Broadcast Message -->
+    <div id="broadcast-msg"></div>
+
+    <!-- Damage Overlay -->
+    <div id="damage-overlay"></div>
+  </div>
+
+  <!-- Pause Menu -->
+  <div id="pause-menu">
+    <div class="pause-content">
+      <h2>⏸ PAUSED</h2>
+      <button class="pause-btn" id="resume-btn">Tiếp Tục</button>
+      <button class="pause-btn" id="quit-btn">Rút Trận</button>
+    </div>
+  </div>
+
+  <!-- Three.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
